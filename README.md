@@ -1,4 +1,6 @@
 # NOC Monitoring Dashboard
+![Dashboard Overview](dashboard.png)
+![Server CPU Chart](chart.png)
 
 A Network Operations Center (NOC) dashboard built with Python, Pandas and Streamlit.
 
