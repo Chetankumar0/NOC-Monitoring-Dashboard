@@ -30,7 +30,7 @@ for row in rows:
         row["Status"] = "Online"
         row["CPU"] = random.randint(10, 70)
 
-# Hamare 2 scenarios
+#  2 scenarios
 rows[900]["Device"] = "Gurgaon-Router-01"
 rows[900]["Status"] = "Offline"
 rows[900]["CPU"] = 0
